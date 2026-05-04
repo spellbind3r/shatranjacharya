@@ -1,0 +1,17 @@
+{
+  "name": "Moonbeam Chess Garden",
+  "short_name": "Moonbeam Chess",
+  "description": "A calm chess learning app for very young children.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#fff7ee",
+  "theme_color": "#ff88b7",
+  "icons": [
+    {
+      "src": "./assets/app-icon.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

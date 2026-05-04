@@ -1,0 +1,20 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="80" y1="60" x2="430" y2="430" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FF8FC0"/>
+      <stop offset="1" stop-color="#8F83FF"/>
+    </linearGradient>
+    <linearGradient id="pawn" x1="256" y1="144" x2="256" y2="372" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFDF6"/>
+      <stop offset="1" stop-color="#F4DFBF"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="120" fill="url(#bg)"/>
+  <circle cx="256" cy="136" r="52" fill="#FFF7FF" fill-opacity="0.92"/>
+  <path d="M168 382C168 327.876 211.876 284 266 284H276C330.124 284 374 327.876 374 382V392H168V382Z" fill="url(#pawn)"/>
+  <path d="M199 285C199 255.729 222.729 232 252 232H290C319.271 232 343 255.729 343 285V313H199V285Z" fill="url(#pawn)"/>
+  <path d="M206 410H336C349.255 410 360 420.745 360 434V446H182V434C182 420.745 192.745 410 206 410Z" fill="#FFF7E6"/>
+  <path d="M154 446H388V470H154V446Z" fill="#F9E2B1"/>
+  <path d="M112 132L130 164L162 182L130 200L112 232L94 200L62 182L94 164L112 132Z" fill="#FFF7C3" fill-opacity="0.9"/>
+  <path d="M402 112L416 138L442 152L416 166L402 192L388 166L362 152L388 138L402 112Z" fill="#FFF7C3" fill-opacity="0.9"/>
+</svg>

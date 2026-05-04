@@ -1,0 +1,9 @@
+{
+  "name": "moonbeam-chess-garden",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A calm, touch-first chess app for young children.",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
